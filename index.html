@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannah & Jacob's Engagement</title>
+<meta name="claude:search" content="An animated engagement invitation. The guest taps a gold wax seal, which lifts away, with a monogram and laurel wreath on a deep plum landscape envelope with gold foil lines; the flap opens on a textured gold liner, the card slides out and turns upright in a soft burst of lavender petals; gold details shimmer. Below are the date, time, venue with map links, add-to-calendar links and the reply-by line. Like a Paperless Post or digital save-the-date envelope.">
+<meta property="og:title" content="Hannah &amp; Jacob's Engagement">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Libre+Baskerville&family=Montserrat:wght@400;500&family=Monsieur+La+Doulaise&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="card7.jpg">
+<style>
+/* VOICE occasion: hushed, formal, tender
+   IDEA a real mailed invitation: dark purple envelope with gold foil, gold liner, gold wax seal, linen-textured envelope with petals
+   PICTURE the envelope itself, opening and handing the card to the guest
+   COLOUR white marble, deep plum envelope, gold leaf and foil, lavender petals; ivory band below with black ink
+   TYPE GFS Didot display + Montserrat engraved small caps; Monsieur La Doulaise signature
+   LAYOUT one full-screen stage (envelope, hint), details band underneath; same order on a phone */
+:root{color-scheme:light;--ivory:#fefbf6;--ink:#1f1f1f;--soft:#6b6762;--lav:#8676b0;--lavd:#5b4889}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--ivory);color:var(--ink)}
+body{font:16px/1.6 "Montserrat",Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.snap *,.snap *::before{transition:none!important}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+
+<style>
+.stage{position:relative;height:100vh;height:100svh;min-height:560px;max-height:1100px;overflow:hidden;background:#f4f3f0 url(marble.jpg) center/cover no-repeat}
+.stage::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,rgba(255,255,255,.5),rgba(255,255,255,0) 60%,rgba(0,0,0,.05));pointer-events:none}
+.petals{position:absolute;inset:0;z-index:7;pointer-events:none;overflow:hidden}
+.petals i{position:absolute;left:0;top:0;border-radius:0 100% 0 100%;opacity:0;will-change:transform,opacity}
+.scene{position:absolute;inset:0;z-index:1}
+.anim .scene{perspective:2600px;perspective-origin:50% 40%}
+.L{position:absolute;left:0;top:0;transform-origin:0 0;visibility:hidden}
+.anim .L{will-change:transform}
+.ready .L{visibility:visible}
+.back,.pocket{width:calc(1700px*var(--u,.3));height:calc(1110px*var(--u,.3))}
+.back{z-index:1;background:linear-gradient(160deg,#2a2331,#1b1620);box-shadow:0 calc(50px*var(--u,.3)) calc(90px*var(--u,.3)) calc(-40px*var(--u,.3)) rgba(30,20,40,.55)}
+.liner,.inside b{background-image:var(--goldtex,none);background-color:#c4a15a;background-size:calc(180px*var(--u,.3))}
+.liner{position:absolute;left:calc(40px*var(--u,.3));right:calc(40px*var(--u,.3));top:calc(40px*var(--u,.3));height:64%}
+.liner::before,.inside b::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(115deg,rgba(255,248,220,0) 42%,rgba(255,248,220,.5) 50%,rgba(255,248,220,0) 58%) no-repeat;background-size:300% 100%;animation:sheen 5.5s ease-in-out 1.2s infinite}
+@keyframes sheen{0%{background-position:100% 0}40%,100%{background-position:0 0}}
+.liner::after,.inside b::after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(255,240,200,.3),rgba(255,255,255,0) 45%,rgba(90,60,10,.25))}
+.pocket{z-index:4;pointer-events:none}
+.p-body::before,.p-ls::before,.p-rs::before,.p-bt::before,.face::before,.inside::before,.back::before{content:"";position:absolute;inset:0;background:var(--linen,none) 0 0/calc(240px*var(--u,.3))}
+.pocket i,.pocket svg{position:absolute;inset:0;display:block;width:100%;height:100%}
+.p-body{clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%);background:#2a2330}
+.p-ls{clip-path:polygon(0 0,53% 58%,0 100%);background:linear-gradient(100deg,#3a3142,#312939 70%,#2a2331)}
+.p-rs{clip-path:polygon(100% 0,47% 58%,100% 100%);background:linear-gradient(260deg,#383040,#302837 70%,#29222f)}
+.p-bs{clip-path:polygon(-2% 100%,50% 40.5%,102% 100%);background:rgba(10,4,20,.32)}
+.p-bt{clip-path:polygon(0 100%,50% 42%,100% 100%);background:linear-gradient(180deg,#3e3447,#352d3d 55%,#2e2735)}
+.p-fs{clip-path:polygon(0 0,100% 0,50% 59.5%);background:rgba(10,4,20,.3);transition:opacity .3s}
+.opened .p-fs{opacity:0}
+.card{z-index:3;width:calc(1000px*var(--cu,.3));height:calc(1555.4px*var(--cu,.3));transform-origin:50% 50%;background:#ebe7e1;box-shadow:0 calc(40px*var(--cu,.3)) calc(90px*var(--cu,.3)) calc(-30px*var(--cu,.3)) rgba(30,25,20,.5),0 calc(4px*var(--cu,.3)) calc(10px*var(--cu,.3)) rgba(30,25,20,.12)}
+.card img{display:block;width:100%;height:100%}
+.flap{z-index:5;width:calc(1700px*var(--u,.3));height:calc(622px*var(--u,.3))}
+.anim .flap{transform-style:preserve-3d}
+.face,.inside,.foil{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.face{clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(180deg,#3a3143,#322a3a 60%,#3c3346)}
+.face::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(255,255,255,.07) 62%,rgba(0,0,0,0) 80%)}
+.anim .foil{transform:translateZ(1px)}
+.foil svg{width:100%;height:100%;overflow:visible;display:block}
+.inside{display:none;transform:scaleY(-1);clip-path:polygon(0 100%,100% 100%,50% 0);background:#2a2330}
+.anim .inside{display:block;transform:rotateX(180deg)}
+.done .inside{display:block}
+.done:not(.anim) .face,.done:not(.anim) .foil,.done:not(.anim) .seal{display:none}
+.inside b{position:absolute;inset:0;clip-path:polygon(5% 95.5%,95% 95.5%,50% 7%)}
+.seal{position:absolute;left:calc(685px*var(--u,.3));top:calc(420px*var(--u,.3));width:calc(330px*var(--u,.3));height:calc(330px*var(--u,.3));padding:0;border:0;background:none;cursor:pointer;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.seal:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.anim .seal{transform:translateZ(2px)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform .9s cubic-bezier(.2,.7,.3,1),opacity .7s ease .1s}
+.seal::before{content:"";position:absolute;inset:calc(-16px*var(--u,.3));border-radius:50%;border:max(1.5px,calc(6px*var(--u,.3))) solid rgba(255,244,214,.9);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.32);opacity:0}}
+.cracked .seal::before{display:none}
+.seal .shine{position:absolute;inset:0;clip-path:circle(43% at 50% 50%);background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,252,236,.7) 50%,rgba(255,255,255,0) 60%) no-repeat;background-size:300% 100%;animation:sheen 5.5s ease-in-out infinite;pointer-events:none;transition:opacity .25s}
+.cracked .seal .shine{opacity:0;transition:opacity .4s}
+.cracked .seal .hl,.cracked .seal .hr{transform:translateY(calc(-22px*var(--u,.3))) scale(1.06);opacity:0}
+.cracked .seal{pointer-events:none}
+</style>
+
+<section class="stage" id="stage" aria-label="Invitation envelope">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <style>
+  .hint,.after{position:absolute;left:16px;right:16px;text-align:center;z-index:8;transition:opacity .6s ease}
+  .hint{bottom:clamp(22px,6vh,60px);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#4a4642}
+  .hint span{display:inline-block;padding:10px 18px;border-radius:40px;background:rgba(255,255,255,.72)}
+  .opened .hint{opacity:0;pointer-events:none}
+  .after{bottom:var(--pb,16px);opacity:0;pointer-events:none;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+  .done .after{opacity:1;pointer-events:auto}
+  .pill{box-sizing:border-box;height:44px;font:500 13px/1 "Montserrat",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;background:rgba(255,255,255,.92);border:1px solid rgba(0,0,0,.08);border-radius:40px;min-height:44px;padding:0 20px;display:inline-flex;align-items:center;cursor:pointer;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+  .pill:hover{background:#fff}
+  .pill:focus-visible{outline:2px solid var(--lav);outline-offset:3px}
+  </style>
+
+  <div class="scene" id="scene">
+    <div class="L back" id="back"><div class="liner"></div></div>
+    <div class="L card" id="card">
+      <img src="card7.jpg" alt="Invitation card: You are invited to the engagement of Hannah Varughese and Jacob Roy, April 03, 2027 at ten-thirty in the morning, New Testament Church, 2545 John West Rd, Dallas, TX 75228. Please contact us to confirm your attendance by March 01, 2027." width="1800" height="2800">
+    </div>
+    <div class="L pocket" id="pocket"><i class="p-body"></i><i class="p-ls"></i><i class="p-rs"></i><i class="p-bs"></i><i class="p-bt"></i><i class="p-fs"></i><svg id="pfoil" viewBox="0 0 1700 1110" aria-hidden="true"></svg></div>
+    <div class="L flap" id="flap">
+      <div class="face"></div>
+      <div class="foil" id="ffoil"></div>
+      <div class="inside"><b></b></div>
+      <button class="seal" id="seal" type="button" aria-label="Break the seal to open the invitation">
+        <svg viewBox="-120 -120 240 240" class="hl" aria-hidden="true"><use href="#wax" clip-path="url(#cl)"/></svg>
+        <svg viewBox="-120 -120 240 240" class="hr" aria-hidden="true"><use href="#wax" clip-path="url(#cr)"/></svg>
+        <i class="shine"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="hint" id="hint"><span>Tap the seal to open</span></div>
+  <div class="after">
+    <a class="pill" href="#details">Event details</a>
+    <button class="pill" type="button" id="replay">Replay</button>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" id="defs">
+    <defs>
+      <radialGradient id="gw" cx="38%" cy="32%" r="75%">
+        <stop offset="0" stop-color="#f4dfa0"/><stop offset=".5" stop-color="#cfa953"/><stop offset="1" stop-color="#86631f"/>
+      </radialGradient>
+      <radialGradient id="gf" cx="50%" cy="45%" r="55%">
+        <stop offset="0" stop-color="#c9a650"/><stop offset=".85" stop-color="#b48f3d"/><stop offset="1" stop-color="#9c792c"/>
+      </radialGradient>
+      <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="-90" y1="-90" x2="90" y2="90">
+        <stop offset="0" stop-color="#fff3c9"/><stop offset=".35" stop-color="#e9cd82"/><stop offset=".6" stop-color="#c39d48"/><stop offset=".8" stop-color="#f3dc98"/><stop offset="1" stop-color="#b8923f"/>
+      </linearGradient>
+      <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="-520" y1="0" x2="-120" y2="260"><stop offset="0" stop-color="#fff8e0" stop-opacity="0"/><stop offset=".5" stop-color="#fffbea" stop-opacity=".95"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;2700 0;2700 0" keyTimes="0;.42;1" dur="5.5s" repeatCount="indefinite"/></linearGradient>
+      <linearGradient id="foilg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1700" y2="900">
+        <stop offset="0" stop-color="#b8913d"/><stop offset=".22" stop-color="#f5e1a2"/><stop offset=".4" stop-color="#c9a34f"/><stop offset=".6" stop-color="#9c772c"/><stop offset=".78" stop-color="#f0d68e"/><stop offset="1" stop-color="#b38c3a"/>
+      </linearGradient>
+      <clipPath id="cl"><polygon points="-130,-130 4,-130 -6,-72 9,-34 -7,4 8,40 -5,78 6,130 -130,130"/></clipPath>
+      <clipPath id="cr"><polygon points="130,-130 4,-130 -6,-72 9,-34 -7,4 8,40 -5,78 6,130 130,130"/></clipPath>
+      <g id="mono"><g transform="scale(0.0435,-0.0435) translate(-1094.5,-287.5)"><path d="M308 -173Q250 -173 193.5 -159.5Q137 -146 91.5 -115.0Q46 -84 19.0 -31.5Q-8 21 -8 99Q-8 155 11.0 204.0Q30 253 61.0 283.5Q92 314 127 314Q139 314 139 308Q139 302 126 298Q101 292 77.5 267.5Q54 243 39.0 203.0Q24 163 24 108Q24 42 48.5 0.0Q73 -42 112.0 -66.0Q151 -90 194.5 -99.5Q238 -109 277 -109Q387 -109 478.5 -74.5Q570 -40 643.5 21.0Q717 82 771.5 161.5Q826 241 862 332Q863 335 864 338Q848 337 837.0 335.0Q826 333 816 329Q794 321 783 321Q777 321 777 329Q777 343 791.5 358.5Q806 374 827 375Q835 375 849.5 375.5Q864 376 880 376Q899 424 921.0 475.0Q943 526 964.0 572.0Q985 618 1001.0 652.0Q1017 686 1024 700Q969 694 910.0 689.5Q851 685 794.0 675.5Q737 666 686 645Q592 606 549.5 542.5Q507 479 507 401Q507 352 534.0 320.0Q561 288 605 288Q645 288 675.0 312.5Q705 337 722.5 374.5Q740 412 740 449Q740 461 737.5 470.5Q735 480 733 484Q733 491 739 491Q752 491 756.5 472.5Q761 454 761 436Q761 396 739.5 357.0Q718 318 680.5 292.5Q643 267 596 267Q554 267 519.5 288.5Q485 310 464.0 347.0Q443 384 443 429Q443 493 472.0 542.5Q501 592 551.5 627.0Q602 662 665 680Q726 698 791.5 705.0Q857 712 920.5 715.5Q984 719 1037 724Q1047 742 1062.5 761.0Q1078 780 1097.0 793.5Q1116 807 1136 807Q1151 807 1162.0 799.5Q1173 792 1173 776Q1173 752 1154.5 736.5Q1136 721 1108.0 713.0Q1080 705 1053 701Q1042 680 1027.0 642.0Q1012 604 994.5 557.5Q977 511 959.5 463.5Q942 416 927 375Q961 373 1006.5 370.5Q1052 368 1100.0 365.5Q1148 363 1191.5 361.0Q1235 359 1263 359Q1274 387 1286 417Q1348 568 1400.0 655.0Q1452 742 1483 752Q1523 765 1538 765Q1544 765 1544 763Q1544 760 1530 753Q1523 749 1501.5 718.0Q1480 687 1450.0 633.5Q1420 580 1387.0 510.0Q1354 440 1324 358Q1341 358 1358.5 359.0Q1376 360 1385 361Q1396 363 1403.5 366.0Q1411 369 1415 369Q1420 369 1420 364Q1420 361 1412 354Q1395 342 1371.0 333.0Q1347 324 1311 322Q1288 256 1268.0 186.5Q1248 117 1248 58Q1248 36 1256.0 16.0Q1264 -4 1286 -4Q1312 -4 1343.0 24.5Q1374 53 1404.0 98.0Q1434 143 1454 193Q1466 193 1466 184Q1442 129 1409.5 77.0Q1377 25 1338.5 -8.5Q1300 -42 1258 -42Q1225 -42 1204.5 -18.0Q1184 6 1184 53Q1184 99 1202.5 170.0Q1221 241 1250 322Q1220 323 1176.0 325.0Q1132 327 1083.0 329.5Q1034 332 989.0 334.0Q944 336 914 337Q910 325 906.0 314.0Q902 303 899 294Q869 206 815.5 123.0Q762 40 687.5 -27.0Q613 -94 517.5 -133.5Q422 -173 308 -173ZM1072 726Q1082 728 1089.5 730.0Q1097 732 1104 734Q1122 740 1129.5 748.0Q1137 756 1137 762Q1137 774 1123 774Q1116 774 1106.0 768.0Q1096 762 1086 748Q1082 742 1078.5 736.5Q1075 731 1072 726Z" transform="translate(0,300)"/><g transform="translate(920,-150)"><path d="M277 -382Q182 -382 105.5 -350.0Q29 -318 -15.5 -257.0Q-60 -196 -60 -110Q-60 -30 -29.0 21.5Q2 73 39 99Q60 114 78.0 120.5Q96 127 102 127Q108 127 108 122Q108 117 103 114Q51 83 23.5 26.0Q-4 -31 -4 -99Q-4 -177 32.0 -234.5Q68 -292 132.0 -323.0Q196 -354 280 -354Q422 -354 551.0 -242.0Q680 -130 800 70Q845 147 885.0 229.0Q925 311 961 391Q997 469 1029.5 531.5Q1062 594 1086.5 637.0Q1111 680 1122 697Q869 663 730.5 589.0Q592 515 592 399Q592 339 623.0 309.5Q654 280 694 280Q733 280 772.5 305.0Q812 330 838.5 374.5Q865 419 865 478Q865 507 847 525Q847 535 857 535Q869 535 878.5 517.0Q888 499 888 472Q888 405 856.5 356.5Q825 308 776.5 282.0Q728 256 677 256Q638 256 603.0 273.0Q568 290 545.5 325.0Q523 360 523 412Q523 480 568.5 530.5Q614 581 696.5 617.0Q779 653 891.5 679.0Q1004 705 1139 724Q1167 763 1190.5 785.0Q1214 807 1242 807Q1258 807 1267.5 799.0Q1277 791 1277 775Q1277 752 1258.0 737.5Q1239 723 1210.0 714.5Q1181 706 1152 701Q1115 637 1087.5 569.5Q1060 502 1036.5 431.5Q1013 361 986.5 287.5Q960 214 924 137Q849 -22 751.0 -138.5Q653 -255 534.0 -318.5Q415 -382 277 -382ZM1170 726Q1211 733 1225.0 743.5Q1239 754 1239 763Q1239 775 1227 775Q1216 775 1200.5 758.5Q1185 742 1170 726Z"/></g></g></g>
+      <g id="relief">
+        <circle r="74" fill="none" stroke-width="2.4"/>
+        <g stroke-width="0"><g id="beads"></g><g id="leaves"></g><use href="#mono" transform="translate(0,-4)"/></g>
+        <g id="branches" fill="none" stroke-width="1.8"></g>
+      </g>
+      <g id="wax">
+        <path id="blobS" fill="rgba(20,10,30,.3)" transform="translate(4,8)"/>
+        <path id="blob" fill="url(#gw)"/>
+        <path id="blobH" fill="none" stroke="#fff7dc" stroke-opacity=".6" stroke-width="3" transform="translate(-1.5,-2) scale(.97)"/>
+        <circle r="80" fill="url(#gf)"/>
+        <circle r="80" fill="none" stroke="#6b4e15" stroke-opacity=".55" stroke-width="2.5"/>
+        <circle r="80.5" fill="none" stroke="#fff3c8" stroke-opacity=".65" stroke-width="1.5" transform="translate(1.2,1.6)"/>
+        <use href="#relief" fill="#5a4212" stroke="#5a4212" opacity=".6" transform="translate(1.4,1.9)"/>
+        <use href="#relief" fill="url(#gold)" stroke="url(#gold)"/>
+        <ellipse cx="-42" cy="-58" rx="30" ry="10" fill="#fff" fill-opacity=".22" transform="rotate(-32 -42 -58)"/>
+      </g>
+    </defs>
+  </svg>
+</section>
+
+<style>
+.details,.verse{display:none}
+.shown .details,.shown .verse{display:block;animation:rise 1.2s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.details{padding:clamp(64px,10vw,120px) max(5vw,16px) 0;text-align:center}
+.details .in{max-width:820px;margin:0 auto}
+.sprig{display:block;margin:0 auto 22px;width:120px;height:36px}
+.pre{margin:0 0 14px;font:italic 400 clamp(18px,2.4vw,21px)/1.4 "GFS Didot",Georgia,serif;color:#3a3734;text-wrap:balance}
+.details h2{margin:0 0 64px;font:400 clamp(22px,3.2vw,32px)/1.6 "Libre Baskerville","Baskerville",Georgia,serif;text-transform:uppercase;letter-spacing:.2em;text-wrap:balance}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #e4ddd2;border-bottom:1px solid #e4ddd2}
+.grid>div{padding:48px 24px 44px}
+.grid>div+div{border-left:1px solid #e4ddd2}
+.lbl{margin:0 0 18px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.big{margin:0;font:400 clamp(22px,3vw,28px)/1.35 "GFS Didot","Didot",Georgia,serif}
+.sub{margin:12px 0 26px;font-size:13px;line-height:1.9;letter-spacing:.2em;text-transform:uppercase}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}
+.links a{color:var(--ink);font-size:13px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--lav);padding:12px 0 4px;white-space:nowrap}
+.links a:hover{color:var(--lavd)}
+.rsvp{margin:72px 0 0;font:italic 400 clamp(18px,2.4vw,22px)/1.5 "GFS Didot",Georgia,serif;text-wrap:balance}
+.sign{margin:56px 0;font:400 clamp(44px,6.4vw,62px)/1.1 "Monsieur La Doulaise","Pinyon Script",cursive;color:#111;word-spacing:.12em}
+.verse{margin:0;padding:0 16px 72px;text-align:center;font:400 13px/2 "GFS Didot",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#3a3734}
+.verse span{display:block;font-size:13px;letter-spacing:.3em;color:var(--soft)}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.grid>div+div{border-left:0;border-top:1px solid #e4ddd2}.details h2{margin-bottom:48px}.rsvp{margin-top:56px}.sign{margin:48px 0}.verse{padding-left:12px;padding-right:12px;font-size:clamp(10px,2.95vw,12px);letter-spacing:.14em;white-space:nowrap}.verse span{font-size:12px;letter-spacing:.24em}}
+</style>
+<section class="details" id="details" aria-label="Event details">
+  <div class="in">
+    <svg class="sprig" viewBox="0 0 120 36" aria-hidden="true">
+      <path d="M8 26 C40 20 80 20 112 26" fill="none" stroke="#7f9c86" stroke-width="1.4"/>
+      <g fill="#9d8fc8" id="buds"></g>
+      <ellipse cx="34" cy="28" rx="7" ry="3" fill="#a9c0ad" transform="rotate(18 34 28)"/>
+      <ellipse cx="86" cy="28" rx="7" ry="3" fill="#a9c0ad" transform="rotate(-18 86 28)"/>
+    </svg>
+    <h2>Hannah &amp; Jacob's<br>Engagement</h2>
+    <div class="grid">
+      <div>
+        <p class="lbl">When</p>
+        <p class="big">Saturday, April 3, 2027</p>
+        <p class="sub">10:30 AM CDT</p>
+        <div class="links">
+          <a id="gcal" href="#">Google Calendar</a>
+          <a id="ocal" href="#">Outlook</a>
+        </div>
+      </div>
+      <div>
+        <p class="lbl">Where</p>
+        <p class="big">New Testament Church</p>
+        <p class="sub">2545 John West Rd<br>Dallas, TX 75228</p>
+        <div class="links">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=New+Testament+Church+2545+John+West+Rd+Dallas+TX+75228">Google Maps</a>
+          <a href="https://maps.apple.com/?q=New+Testament+Church&amp;address=2545+John+West+Rd,+Dallas,+TX+75228">Apple Maps</a>
+        </div>
+      </div>
+    </div>
+    <p class="rsvp">Please contact us to confirm your attendance by March 1, 2027</p>
+    <p class="sign">Hannah &amp; &nbsp;Jacob</p>
+  </div>
+</section>
+<p class="verse">O taste and see that the Lord is good<span>Psalm 34:8</span></p>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const stage=$('stage'),scene=$('scene'),back=$('back'),card=$('card'),pocket=$('pocket'),flap=$('flap'),seal=$('seal');
+const EW=1700,EH=1110,FH=622,CW=1000,CH=1555.4;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let state='closed',anims=[],timers=[],petals=[];
+const f1=n=>n.toFixed(1);
+
+/* gold seal: smooth disc, beaded ring, laurel wreath */
+{let d='';for(let i=0;i<=72;i++){const a=i/72*Math.PI*2,r=104+Math.sin(a*3+.6)*1.6+Math.sin(a*5+2)*1.1;d+=(i?'L':'M')+f1(Math.cos(a)*r)+' '+f1(Math.sin(a)*r)}
+ for(const id of ['blob','blobS','blobH'])$(id).setAttribute('d',d+'Z');}
+$('beads').innerHTML=Array.from({length:44},(_,i)=>{const a=i/44*Math.PI*2;return `<circle cx="${f1(Math.cos(a)*88)}" cy="${f1(Math.sin(a)*88)}" r="2.1"/>`}).join('');
+{let lv='',br='';const R=60;
+ for(const side of [-1,1]){
+  br+=`<path d="M${f1(Math.cos(Math.PI/2-side*.18)*R)} ${f1(Math.sin(Math.PI/2-side*.18)*R)} A${R} ${R} 0 0 ${side<0?0:1} ${f1(Math.cos(Math.PI/2-side*2.25)*R)} ${f1(Math.sin(Math.PI/2-side*2.25)*R)}"/>`;
+  for(let k=0;k<9;k++){const a=Math.PI/2-side*(.32+k*.23),x=Math.cos(a)*R,y=Math.sin(a)*R,t=a*180/Math.PI+(side<0?0:180),sz=7.5-k*.35;
+   for(const o of [-1,1]){const ang=t-o*38*side;const ox=x+Math.cos(a)*o*5,oy=y+Math.sin(a)*o*5;
+    lv+=`<ellipse cx="${f1(ox)}" cy="${f1(oy)}" rx="${f1(sz)}" ry="${f1(sz*.42)}" transform="rotate(${f1(ang+90*side)} ${f1(ox)} ${f1(oy)})"/>`}}
+ }
+ lv+=`<circle cx="0" cy="${R+1}" r="3.2"/><circle cx="-7" cy="${R+4}" r="1.8"/><circle cx="7" cy="${R+4}" r="1.8"/>`;
+ $('leaves').innerHTML=lv;}
+
+/* gold foil lines: one along the flap's edges, one along the bottom flap */
+{const d=34,L=Math.hypot(EW/2,FH),x0=d*L/FH,yT=FH-d*L/EW*2;
+ $('ffoil').innerHTML=`<svg viewBox="0 0 ${EW} ${FH}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${f1(x0)},0 ${EW/2},${f1(yT)} ${f1(EW-x0)},0" fill="none" stroke="url(#foilg)" stroke-width="5" stroke-linejoin="miter"/><polyline points="0,0 ${EW/2},${FH} ${EW},0" fill="none" stroke="url(#foilg)" stroke-width="3"/></svg>`;
+ const ay=EH*.42,L2=Math.hypot(EW/2,EH-ay),dd=30*L2/(EW/2);
+ $('pfoil').innerHTML=`<polyline points="0,${f1(EH+dd)} ${EW/2},${f1(ay+dd)} ${EW},${f1(EH+dd)}" fill="none" stroke="url(#foilg)" stroke-width="5"/><polyline points="0,${EH} ${EW/2},${f1(ay)} ${EW},${EH}" fill="none" stroke="url(#foilg)" stroke-width="2.5" opacity=".8"/>`;}
+ for(const host of [$('ffoil').querySelector('svg'),$('pfoil')])for(const pl of [...host.querySelectorAll('polyline')]){const c=pl.cloneNode();c.setAttribute('stroke','url(#glint)');c.removeAttribute('opacity');host.appendChild(c)}
+
+/* lavender buds on the divider sprig */
+$('buds').innerHTML=[16,24,32,42,52,60,68,78,88,96,104].map((x,i)=>{const y=24-Math.sin(x/120*Math.PI)*3-(i%2?4:0);return `<ellipse cx="${x}" cy="${f1(y)}" rx="2.6" ry="4.2" transform="rotate(${i%2?-25:25} ${x} ${f1(y)})"/>`}).join('');
+
+/* textures, drawn once */
+{
+ const c=document.createElement('canvas');c.width=c.height=180;const g=c.getContext('2d');
+ g.fillStyle='#c19f57';g.fillRect(0,0,180,180);
+ let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+ for(let y=0;y<180;y+=2){g.fillStyle=`rgba(${r()<.5?'255,236,180':'110,78,25'},${(r()*.22).toFixed(3)})`;g.fillRect(0,y,180,1)}
+ for(let x=0;x<180;x+=2){g.fillStyle=`rgba(${r()<.5?'255,236,180':'110,78,25'},${(r()*.18).toFixed(3)})`;g.fillRect(x,0,1,180)}
+ for(let i=0;i<900;i++){g.fillStyle=`rgba(255,${230+r()*25|0},${170+r()*60|0},${(r()*.6).toFixed(2)})`;g.fillRect(r()*180,r()*180,1+r()*1.5,1+r()*1.5)}
+ document.documentElement.style.setProperty('--goldtex',`url(${c.toDataURL()})`);
+ const ln=document.createElement('canvas');ln.width=ln.height=240;const lg=ln.getContext('2d');
+ for(let y=0;y<240;y+=3)for(let x=-10;x<240;x+=10+r()*14){lg.fillStyle=`rgba(${r()<.5?'255,255,255':'0,0,0'},${(r()*.075).toFixed(3)})`;lg.fillRect(x,y,8+r()*22,1.5)}
+ for(let x=0;x<240;x+=3)for(let y=-10;y<240;y+=10+r()*14){lg.fillStyle=`rgba(${r()<.5?'255,255,255':'0,0,0'},${(r()*.06).toFixed(3)})`;lg.fillRect(x,y,1.5,8+r()*22)}
+ for(let i=0;i<40;i++){lg.fillStyle=`rgba(255,255,255,${(.04+r()*.05).toFixed(3)})`;r()<.5?lg.fillRect(r()*240,r()*240|0,20+r()*40,2):lg.fillRect(r()*240|0,r()*240,2,20+r()*40)}
+ document.documentElement.style.setProperty('--linen',`url(${ln.toDataURL()})`);
+}
+
+/* envelope parts use a top-left origin; the card uses its centre */
+/* parts are built at their real on-screen size (units U and CU), so phones never have to draw them oversized;
+   3D transforms are used only while the opening plays, flat 2D ones at rest */
+let U=.3,CU=.3;
+const T=(x,y,s,rx)=>{const k=s/U;return `translate3d(${x}px,${y}px,0) scale3d(${k},${k},${k})`+(rx==null?'':` rotateX(${rx}deg)`)};
+const C=(X,Y,s,r)=>{const k=s/CU;return `translate3d(${X-CW*CU/2}px,${Y-CH*CU/2}px,0) scale3d(${k},${k},${k}) rotate(${r}deg)`};
+const T2=(x,y,s,flip)=>`translate(${x}px,${y}px) scale(${s/U})`+(flip?' scaleY(-1)':'');
+const C2=(X,Y,s,r)=>`translate(${X-CW*CU/2}px,${Y-CH*CU/2}px) scale(${s/CU}) rotate(${r}deg)`;
+function units(g){U=g.fs;CU=g.cs;stage.style.setProperty('--pb',g.pad+'px');stage.style.setProperty('--u',U);stage.style.setProperty('--cu',CU)}
+
+function geo(){
+ const W=stage.clientWidth,H=stage.clientHeight;
+ const hb=$('hint').getBoundingClientRect(),sb=stage.getBoundingClientRect();
+ const t0=Math.max(20,H*.05),t1=hb.top-sb.top-24;
+ const es=Math.min((t1-t0)/EH,W*.94/EW,.52);
+ const ex=(W-EW*es)/2,ey=t0+(t1-t0-EH*es)/2;
+ /* open view: equal space above the card, between card and buttons, and below the buttons */
+ const BH=44,cs=Math.min((H-BH-48)/CH,W*.94/CW),pad=(H-BH-CH*cs)/3,ctop=pad;
+ const fs=Math.min(cs,W*.98/EW);
+ return {W,H,es,ex,ey,cs,pad,cX:W/2,cY:ctop+CH*cs/2,fs,fx:(W-EW*fs)/2,fy:ctop+CH*cs*.66};
+}
+
+function place(st){
+ const g=geo();units(g);
+ if(st==='closed'){
+  for(const el of [back,pocket])el.style.transform=T2(g.ex,g.ey,g.es);
+  flap.style.transform=T2(g.ex,g.ey,g.es);
+  card.style.transform=C2(g.ex+EW/2*g.es,g.ey+(EH/2+12)*g.es,g.es,-90);
+ }else{
+  for(const el of [back,pocket])el.style.transform=T2(g.fx,g.fy,g.fs);
+  flap.style.transform=T2(g.fx,g.fy,g.fs,true);
+  card.style.transform=C2(g.cX,g.cY,g.cs,0);
+ }
+}
+
+function setZ(open){flap.style.zIndex=open?2:5;card.style.zIndex=open?6:3}
+function stop(){anims.forEach(a=>{try{a.cancel()}catch(e){}});anims=[];timers.forEach(clearTimeout);timers=[]}
+const at=(ms,fn)=>timers.push(setTimeout(fn,ms));
+
+function finish(){
+ stop();state='open';setZ(true);
+ stage.classList.add('opened','cracked','revealed','done');stage.classList.remove('anim');place('open');document.body.classList.add('shown');
+}
+
+function open(){
+ if(state!=='closed')return;
+ state='opening';stage.classList.add('opened','cracked','anim');
+ if(RM||!card.animate){finish();return}
+ const g=geo(),{ex,ey,es}=g;units(g);
+ const X0=ex+EW/2*es,Y0=ey+(EH/2+12)*es,half=CW/2*es;
+ const yA=Math.max(g.H*.03,8)+half,yM=Math.max(Y0-g.H*.12,yA);
+ const eyA=yA+half+24*es;
+ const o=(d,delay,e='cubic-bezier(.45,.05,.25,1)')=>({duration:d,delay,easing:e,fill:'forwards'});
+ const ease3='cubic-bezier(.3,.7,.2,1)';
+ /* 1. the seal breaks and the flap folds back */
+ anims.push(flap.animate([{transform:T(ex,ey,es,0)},{transform:T(ex,ey,es,180)}],o(1000,550,'cubic-bezier(.5,0,.3,1)')));
+ at(1060,()=>flap.style.zIndex=2);
+ /* 2. the card rises while the envelope drops away */
+ const t2=1450,d2=1400;
+ anims.push(card.animate([{transform:C(X0,Y0,es,-90),offset:0},{transform:C(X0,yM,es,-90),offset:.4},{transform:C(X0,yA,es,-90),offset:1}],o(d2,t2)));
+ for(const el of [back,pocket])anims.push(el.animate([{transform:T(ex,ey,es),offset:0},{transform:T(ex,ey+g.H*.03,es),offset:.4},{transform:T(ex,eyA,es),offset:1}],o(d2,t2)));
+ anims.push(flap.animate([{transform:T(ex,ey,es,180),offset:0},{transform:T(ex,ey+g.H*.03,es,180),offset:.4},{transform:T(ex,eyA,es,180),offset:1}],o(d2,t2)));
+ /* 3. it turns upright and comes forward */
+ const t3=t2+d2,d3=1250;
+ at(t3,()=>card.style.zIndex=6);
+ anims.push(card.animate([{transform:C(X0,yA,es,-90)},{transform:C(g.cX,g.cY,g.cs,0)}],o(d3,t3,ease3)));
+ for(const el of [back,pocket])anims.push(el.animate([{transform:T(ex,eyA,es)},{transform:T(g.fx,g.fy,g.fs)}],o(d3,t3,ease3)));
+ anims.push(flap.animate([{transform:T(ex,eyA,es,180)},{transform:T(g.fx,g.fy,g.fs,180)}],o(d3,t3,ease3)));
+ /* 4. a pop of petals as the card comes free */
+ at(t3,()=>{stage.classList.add('revealed');burst(g)});
+ at(t3+d3+120,finish);
+}
+
+function burst(g){
+ const box=$('petals'),k=Math.min(g.W,g.H)/800,M=Math.min(g.W,g.H*1.2),cw=CW*g.cs,ch=CH*g.cs,NP=56;
+ const lav=[['#d9cff0','#a493cf'],['#c9bce6','#8f7dbf'],['#ece6f7','#b8aadb'],['#bfb0e0','#7f6cae']],ivory=['#f4f1ea','#d8d0c0'],sage=['#c7d6c4','#88a386'];
+ let r=Date.now()%2147483646+1;const rnd=()=>(r=r*16807%2147483647)/2147483647;
+ for(let i=0;i<NP;i++){
+  const el=document.createElement('i'),w=(15+rnd()*16)*Math.max(k,.65),q=rnd(),c=q<.08?sage:q<.18?ivory:lav[Math.floor(rnd()*4)];
+  el.style.width=w+'px';el.style.height=w*1.45+'px';el.style.background=`linear-gradient(135deg,${c[0]},${c[1]})`;box.appendChild(el);
+  /* evenly spaced directions all the way round, alternating near, middle and far reaches */
+  const a=-Math.PI/2+(i/NP)*Math.PI*2+(rnd()-.5)*(Math.PI*2/NP)*.8,d=M*(.24+.11*(i%3)+.06*rnd());
+  const x0=g.cX+Math.cos(a)*cw*.12,y0=g.cY-ch*.1+Math.sin(a)*ch*.08;
+  const x1=x0+Math.cos(a)*d,y1=y0+Math.sin(a)*d*.8,x2=x1+(rnd()-.5)*120*k,y2=y1+g.H*(.25+rnd()*.25);
+  const r0=rnd()*360,r1=r0+(rnd()-.5)*300,r2=r1+(rnd()-.5)*240;
+  const an=el.animate([{transform:`translate(${x0}px,${y0}px) rotate(${r0}deg) scale(.3)`,opacity:0},{transform:`translate(${x0}px,${y0}px) rotate(${r0}deg) scale(.5)`,opacity:1,offset:.06},{transform:`translate(${x1}px,${y1}px) rotate(${r1}deg) scale(1)`,opacity:1,offset:.42,easing:'ease-in-out'},{transform:`translate(${x2}px,${y2}px) rotate(${r2}deg) scale(.9)`,opacity:0}],{duration:2800+rnd()*1400,delay:rnd()*260,easing:'cubic-bezier(.15,.75,.35,1)',fill:'both'});
+  an.onfinish=()=>el.remove();petals.push(an);
+ }
+}
+
+function reset(){
+ stop();state='closed';
+ stage.classList.add('snap');
+ stage.classList.remove('opened','cracked','revealed','done','anim');document.body.classList.remove('shown');
+ petals.forEach(a=>{try{a.cancel()}catch(e){}});petals=[];$('petals').innerHTML='';
+ setZ(false);place('closed');
+ void stage.offsetWidth;stage.classList.remove('snap');
+ stage.scrollIntoView({behavior:RM?'auto':'smooth'});
+}
+
+seal.addEventListener('click',e=>{e.stopPropagation();open()});
+scene.addEventListener('click',e=>{if(state==='closed'&&e.target.closest('.L'))open()});
+$('replay').addEventListener('click',reset);
+let rt;const ro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>{if(state!=='opening')place(state)},60)});ro.observe(stage);
+
+/* in a background tab, rest the looping shimmer */
+{const defs=$('defs');
+ const upd=()=>{const z=document.hidden;document.documentElement.classList.toggle('still',z);try{z?defs.pauseAnimations():defs.unpauseAnimations()}catch(e){}};
+ document.addEventListener('visibilitychange',upd);upd();}
+
+/* calendar links */
+const title="Hannah & Jacob's Engagement",loc='New Testament Church, 2545 John West Rd, Dallas, TX 75228';
+const q=encodeURIComponent;
+$('gcal').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(title)}&dates=20270403T153000Z/20270403T173000Z&ctz=America/Chicago&location=${q(loc)}&details=${q('Engagement of Hannah Varughese & Jacob Roy')}`;
+$('ocal').href=`https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=${q(title)}&startdt=2027-04-03T10:30:00-05:00&enddt=2027-04-03T12:30:00-05:00&location=${q(loc)}`;
+
+place('closed');
+requestAnimationFrame(()=>stage.classList.add('ready'));
+}
+</script>
+</body>
+</html>
